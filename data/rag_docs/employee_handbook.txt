@@ -1,0 +1,21 @@
+# GLOBAL TECH INC. - EMPLOYEE HANDBOOK & CULTURE CODE
+
+## 1. Welcome to Global Tech Inc.
+We are a remote-first organization focused on pushing the boundaries of AI, software engineering, and data science. Our mission is to build intelligent agents that solve real-world problems.
+
+## 2. Our Values
+- **Integrity**: We maintain the highest standards of ethics and data privacy.
+- **Innovation**: We actively experiment with cutting-edge technologies (like LangGraph, vector search, and LLM orchestration).
+- **Collaboration**: We work across cross-functional autonomous teams.
+- **Ownership**: Every engineer has full ownership of their feature set, from design to production.
+
+## 3. Remote-First Policy
+- **Flexible Hours**: Core collaboration hours are 10:00 AM to 3:00 PM EST. Outside of this, team members manage their own schedules.
+- **Home Office Stipend**: We provide a $1,500 stipend upon joining to set up a ergonomic home office.
+- **Learning & Development**: We cover up to $2,000 annually for courses, books, certifications, and technical conferences.
+
+## 4. Performance & Growth
+Engineers are evaluated bi-annually on:
+- Code Quality and Architectural Design.
+- Project Delivery and Team Collaboration.
+- Contribution to open-source or community knowledge sharing.

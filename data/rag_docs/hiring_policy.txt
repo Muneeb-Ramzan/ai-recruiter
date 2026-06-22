@@ -1,0 +1,18 @@
+# GLOBAL TECH INC. - RECRUITMENT & CANDIDATE EVALUATION POLICY
+
+## 1. Objective
+This policy defines the standards and processes for screening, evaluating, and hiring candidates at Global Tech Inc. We aim to identify top-tier talent with strong alignment with our technical stack and cultural values.
+
+## 2. Core Evaluation Principles
+We assess candidates across four key areas:
+- **Technical Competency (40%)**: Skill alignment with the required tools (e.g. Python, LangGraph, LLMs).
+- **Core ATS Score (30%)**: Overall resume presentation, keywords, education alignment, and professional layout.
+- **Experience Score (20%)**: Years of experience, relevance of past jobs, and industry domain experience.
+- **Project Work (10%)**: Quality and complexity of projects listed in the candidate's portfolio or GitHub.
+
+## 3. Screening & ATS Standards
+- **ATS Threshold**: The standard passing score for direct interview routing is **80/100**. Candidates scoring below this threshold are marked for rejection or future talent pool matching, unless an exception is approved.
+- **Experience Alignment**: For mid-to-senior roles (e.g. Generative AI Engineer), a minimum of 2+ years of hands-on experience in machine learning or AI development is strongly preferred.
+
+## 4. Diversity, Equity, and Inclusion
+Global Tech Inc. is committed to equal opportunity hiring. We evaluate candidates strictly based on technical expertise, professional experience, and cultural alignment. All identifying details (such as names, gender, or location) should be processed without bias.

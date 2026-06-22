@@ -1,0 +1,22 @@
+# GLOBAL TECH INC. - TECHNICAL STANDARDS & CODING GUIDELINES
+
+## 1. Stack and Environment
+- **Backend**: Python 3.10+ (using FastAPI, Pydantic, and asyncio for high performance).
+- **Frontend**: Next.js / React with TypeScript.
+- **AI Orchestration**: LangGraph and LangChain for structured, stateful multi-agent workflows.
+- **Databases**: PostgreSQL (transactional), SQLite (local caching), and vector-based storage (embeddings).
+
+## 2. Python Coding Guidelines
+- **PEP 8**: Adherence to PEP 8 is mandatory. Use `black` and `ruff` for formatting and linting.
+- **Type Hinting**: All function signatures must include type hints.
+- **Error Handling**: Use structured exceptions. Avoid broad `try: except: pass` statements. Always log errors with contextual details.
+- **Asynchronous Code**: Prefer `async` and `await` for I/O bound operations (API integrations, database queries, and LLM requests).
+
+## 3. Testing Policies
+- **Unit Tests**: All core logic, helpers, and graph nodes must have at least 80% unit test coverage.
+- **Mocking**: External APIs (like Gemini or OpenAI API calls) must be mocked in test suites to prevent network dependency.
+- **Integration Tests**: Test whole graphs with mock states to ensure state transition consistency.
+
+## 4. Security Baselines
+- Never commit secrets or API keys to git. Use environment variables and load them via `.env` or configuration management.
+- Validate all incoming user inputs using Pydantic schemas.
